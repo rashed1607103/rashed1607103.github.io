@@ -39,7 +39,19 @@
         <a href="#education">Education</a>
         <a href="#experience">Experience</a>
         <a href="#awards">Awards</a>
-        <a href="mailto:rashed1163032@gmail.com">Contact Me</a>
+        <details class="contact-menu">
+    <summary>Contact Me</summary>
+    <div class="contact-popup">
+        <p>Email me:</p>
+        <a href="mailto:rashed1163032@gmail.com">
+            rashed1163032@gmail.com
+        </a>
+        <button type="button"
+            onclick="navigator.clipboard.writeText('rashed1163032@gmail.com').then(() => this.textContent='Copied!')">
+            Copy Email
+        </button>
+    </div>
+</details>
       </nav>
 
       <section id="about" class="section intro">
