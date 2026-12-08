@@ -175,3 +175,13 @@ footer { color: #888; font-size: 11px; padding: 2px 0 20px; }
         gap: 5px;
     }
 }
+.paper-title {
+    color: #003366;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.paper-title:hover {
+    color: #001F4D;
+    text-decoration: underline;
+}
