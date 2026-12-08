@@ -176,12 +176,12 @@ footer { color: #888; font-size: 11px; padding: 2px 0 20px; }
     }
 }
 .paper-title {
-    color: #001A33;
+    color: #000033;
     text-decoration: none;
     font-weight: 600;
 }
 
 .paper-title:hover {
-    color: #001F4D;
+    color: #000033;
     text-decoration: underline;
 }
