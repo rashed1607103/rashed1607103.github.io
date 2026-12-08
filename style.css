@@ -73,3 +73,22 @@ footer { color: #888; font-size: 11px; padding: 2px 0 20px; }
     display: block;
     margin: 0 0 20px 0;
 }
+.contact-action {
+    margin-top: 22px;
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 11px 24px;
+    background: #263b55;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.contact-button:hover {
+    background: #405d7c;
+    color: #ffffff;
+}
