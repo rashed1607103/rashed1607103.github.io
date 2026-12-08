@@ -141,3 +141,37 @@ footer { color: #888; font-size: 11px; padding: 2px 0 20px; }
         gap: 5px;
     }
 }
+#education .education-entry {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+#education .education-date {
+    flex: 0 0 140px;
+    min-width: 140px;
+    font-weight: 600;
+    color: #263b55;
+}
+
+#education .education-details {
+    flex: 1;
+    min-width: 0;
+}
+
+#education .education-details h3 {
+    margin-top: 0;
+}
+
+#education .education-details p {
+    margin: 6px 0;
+}
+
+@media (max-width: 600px) {
+    #education .education-entry {
+        flex-direction: column !important;
+        gap: 5px;
+    }
+}
