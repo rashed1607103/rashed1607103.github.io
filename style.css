@@ -87,6 +87,27 @@ footer { color: #888; font-size: 11px; padding: 2px 0 20px; }
     font-weight: 600;
     font-size: 14px;
 }
+.contact-popup p {
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+.contact-popup a {
+    display: block;
+    color: #263b55;
+    font-size: 14px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.contact-popup button {
+    padding: 8px 14px;
+    background: #263b55;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
 .contact-button:hover {
     background: #405d7c;
