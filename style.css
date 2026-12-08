@@ -63,3 +63,13 @@ footer { color: #888; font-size: 11px; padding: 2px 0 20px; }
     display: block;
     margin-bottom: 24px;
 }
+.profile img.profile-photo {
+    width: 150px !important;
+    height: 150px !important;
+    max-width: 150px !important;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+    margin: 0 0 20px 0;
+}
