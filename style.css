@@ -113,3 +113,31 @@ footer { color: #888; font-size: 11px; padding: 2px 0 20px; }
     background: #405d7c;
     color: #ffffff;
 }
+.education-entry {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+    align-items: start;
+}
+
+.education-date {
+    font-weight: 600;
+    color: #263b55;
+    padding-top: 3px;
+}
+
+.education-details h3 {
+    margin-top: 0;
+}
+
+.education-details p {
+    margin: 6px 0;
+}
+
+@media (max-width: 600px) {
+    .education-entry {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+}
